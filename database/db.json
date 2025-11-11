@@ -1,0 +1,17 @@
+{
+"products": [
+{ "id": 1, "name": "Bananas (1kg)", "price": 40, "category": "Fruits", "image": "https://frugivore-bucket.s3.amazonaws.com/media/package/img_one/2021-07-10/Standrad_Banana_WAnKgF3.jpg" },
+{ "id": 2, "name": "Tomatoes (1kg)", "price": 50, "category": "Vegetables", "image": "https://media.post.rvohealth.io/wp-content/uploads/2020/09/AN313-Tomatoes-732x549-Thumb.jpg" },
+{ "id": 3, "name": "Milk 1L", "price": 60, "category": "Dairy", "image": "https://static1.squarespace.com/static/6508404030fe0519d54c5c79/652d5f6de438172996f955d7/652d606fe438172996f9a456/1749142856255/fresh-milk-mug-jug-wooden-table-scaled-584x388.jpeg?format=1500w" },
+{ "id": 4, "name": "Eggs (12)", "price": 120, "category": "Dairy", "image": "https://www.shutterstock.com/image-photo/organic-chicken-eggs-paper-260nw-2645439451.jpg" },
+{ "id": 5, "name": "Apples (1kg)", "price": 130, "category": "Fruits", "image": "https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=800&q=80" }
+],
+"coupons": [
+{ "code": "WELCOME10", "type": "percent", "value": 10 },
+{ "code": "FLAT50", "type": "flat", "value": 50 }
+],
+"discountRules": {
+"threshold": 500,
+"percent": 10
+}
+}
